@@ -1,3 +1,9 @@
 [gd_scene format=3 uid="uid://dulgylsoqu30p"]
 
-[node name="Node2D" type="Node2D" unique_id=1614487080]
+[node name="Area2D" type="Area2D" unique_id=65473529]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1293242022]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=522480049]
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=14548006]
