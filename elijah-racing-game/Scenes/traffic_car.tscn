@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cofhi4kgab8e5"]
+
+[ext_resource type="Script" uid="uid://vpfyjlhvbhf6" path="res://Scripts/traffic_car.tscn.gd" id="1_re8se"]
+[ext_resource type="Texture2D" uid="uid://dck08j024y3kn" path="res://Sprites/Spritesheets/spritesheet_vehicles.png" id="2_63m1y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_toorr"]
+size = Vector2(67, 112)
+
+[node name="Traffic Car" type="Area2D" unique_id=65473529]
+script = ExtResource("1_re8se")
+
+[node name="CarSprite" type="Sprite2D" parent="." unique_id=1293242022]
+texture = ExtResource("2_63m1y")
+region_enabled = true
+region_rect = Rect2(0, 0, 71, 115)
+
+[node name="HitBox" type="CollisionShape2D" parent="." unique_id=522480049]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_toorr")
+
+[node name="VisibilityNotifier" type="VisibleOnScreenNotifier2D" parent="." unique_id=14548006]
+position = Vector2(-19, 41)
+rect = Rect2(-13, -96, 65, 111)
+
+[connection signal="screen_exited" from="VisibilityNotifier" to="." method="_on_visibility_notifier_screen_exited"]

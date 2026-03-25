@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://jdk23r7phpmq"]
+
+[ext_resource type="Script" uid="uid://c3r1aqpaf5um4" path="res://Scenes/player.gd" id="1_kyqiw"]
+[ext_resource type="Texture2D" uid="uid://upqu6g6p2m5n" path="res://Sprites/carNo.png" id="2_gntrk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dewec"]
+size = Vector2(54, 112)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5ixxa"]
+size = Vector2(65, 123)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1341442268]
+script = ExtResource("1_kyqiw")
+
+[node name="PlayerSprite" type="Sprite2D" parent="." unique_id=2089065288]
+position = Vector2(0, 5.9604645e-08)
+rotation = 1.5707964
+scale = Vector2(0.1271105, 0.1540355)
+texture = ExtResource("2_gntrk")
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=833371967]
+position = Vector2(3, 0)
+shape = SubResource("RectangleShape2D_dewec")
+
+[node name="NearMissDetector" type="Area2D" parent="." unique_id=782189814]
+
+[node name="NearMissShape" type="CollisionShape2D" parent="NearMissDetector" unique_id=2113239801]
+position = Vector2(3, 0)
+shape = SubResource("RectangleShape2D_5ixxa")
+debug_color = Color(0.8193974, 0.3342568, 0.5903042, 0.41960785)
