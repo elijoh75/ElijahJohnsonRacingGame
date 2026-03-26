@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://jdk23r7phpmq"]
 
-[ext_resource type="Script" uid="uid://c3r1aqpaf5um4" path="res://Scenes/player.gd" id="1_kyqiw"]
+[ext_resource type="Script" uid="uid://c3r1aqpaf5um4" path="res://Scripts/player.gd" id="1_kyqiw"]
 [ext_resource type="Texture2D" uid="uid://upqu6g6p2m5n" path="res://Sprites/carNo.png" id="2_gntrk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dewec"]

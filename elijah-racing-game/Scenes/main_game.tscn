@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://dmyhftk3fd63a"]
+
+[ext_resource type="PackedScene" uid="uid://jdk23r7phpmq" path="res://Scenes/Player.tscn" id="1_l756w"]
+[ext_resource type="Script" uid="uid://dr8unbsncy1bf" path="res://Scenes/main_game.gd" id="1_pu3va"]
+
+[node name="MainGame" type="Node2D" unique_id=1374045335]
+script = ExtResource("1_pu3va")
+
+[node name="RoadBackground" type="ParallaxBackground" parent="." unique_id=1839241261]
+
+[node name="RoadLayer" type="ParallaxLayer" parent="RoadBackground" unique_id=1365468551]
+
+[node name="RoadTexture" type="Sprite2D" parent="RoadBackground/RoadLayer" unique_id=1418840252]
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=997718688]
+
+[node name="DifficultyTimer" type="Timer" parent="." unique_id=464908722]
+
+[node name="Lane1" type="Marker2D" parent="." unique_id=657824746]
+
+[node name="Lane2" type="Marker2D" parent="." unique_id=1107809417]
+
+[node name="Lane3" type="Marker2D" parent="." unique_id=1876432069]
+
+[node name="Lane4" type="Marker2D" parent="." unique_id=1722954674]
+
+[node name="CharacterBody2D" parent="." unique_id=1341442268 instance=ExtResource("1_l756w")]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=2047195298]
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=1643785905]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="GameOverUI" type="Control" parent="HUD" unique_id=287745107]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
